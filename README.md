@@ -2,7 +2,7 @@
 
 **Gerenciamento centralizado com FortiManager e VPN IPsec Site-to-Site**
 
-![Topologia da infraestrutura](diagrams/topologia.png)
+![Topologia da infraestrutura](diagrams/topologia.svg)
 
 ## Sobre o projeto
 
