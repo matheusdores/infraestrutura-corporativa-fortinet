@@ -12,14 +12,12 @@
 <rect x="45" y="30" width="12" height="52" fill="#ed342d"/>
 <text x="82" y="58" class="h">INFRAESTRUTURA CORPORATIVA FORTINET</text>
 <text x="82" y="88" class="sub">Topologia lógica • FortiGate • FortiManager • VPN IPsec Site-to-Site</text>
-<!-- zones -->
 <rect x="455" y="150" width="690" height="325" rx="34" class="zone"/>
 <rect x="65" y="570" width="650" height="315" rx="34" class="zone"/>
 <rect x="885" y="570" width="650" height="315" rx="34" class="zone"/>
 <rect x="670" y="132" width="260" height="44" rx="22" fill="url(#red)"/><text x="800" y="161" text-anchor="middle" class="h" style="font-size:22px">MATRIZ SP • HUB</text>
 <rect x="220" y="550" width="270" height="44" rx="22" fill="url(#red)"/><text x="355" y="579" text-anchor="middle" class="h" style="font-size:22px">FILIAL RJ • SPOKE</text>
 <rect x="1075" y="550" width="270" height="44" rx="22" fill="url(#red)"/><text x="1210" y="579" text-anchor="middle" class="h" style="font-size:22px">FILIAL PR • SPOKE</text>
-<!-- center nodes -->
 <rect x="660" y="200" width="280" height="90" class="node"/>
 <rect x="685" y="220" width="52" height="48" rx="7" fill="#c9272c"/>
 <path d="M695 232h32M695 244h32M695 256h32" stroke="white" stroke-width="5"/>
@@ -34,11 +32,9 @@
 <rect x="1025" y="378" width="70" height="30" class="tag"/><text x="1060" y="399" text-anchor="middle" class="tagt">port2</text>
 <rect x="760" y="435" width="80" height="30" class="tag"/><text x="800" y="456" text-anchor="middle" class="tagt">port3</text>
 <text x="800" y="496" text-anchor="middle" class="ip">200.200.200.1/30</text>
-<!-- Internet cloud -->
 <path d="M790 535 C760 535 745 557 750 580 C716 580 700 603 711 628 C722 652 747 660 772 652 H835 C868 652 888 630 880 605 C874 585 854 577 837 579 C840 553 820 535 790 535Z" fill="#e4f3fb" stroke="#6d9bb7" stroke-width="3"/>
 <text x="795" y="610" text-anchor="middle" class="nt">INTERNET</text>
 <path d="M800 496V535" class="line"/>
-<!-- spoke boxes -->
 <rect x="250" y="650" width="280" height="100" class="node"/>
 <path d="M274 675h48v48h-48z" fill="#174765"/><path d="M274 691h48M290 675v48M306 675v48" stroke="#fff" stroke-width="3"/>
 <text x="340" y="684" class="nt">FGT-SPOKE-RJ</text><text x="340" y="712" class="ip">FortiOS 7.2.4 build 1396</text><text x="340" y="738" class="small">VPN-RJ • port1 WAN</text>
@@ -52,11 +48,10 @@
 <text x="1160" y="684" class="nt">FGT-SPOKE-PR</text><text x="1160" y="712" class="ip">FortiOS 7.2.4 (informado)</text><text x="1160" y="738" class="small">Configuração pendente</text>
 <path d="M1350 700H1445" class="line"/><text x="1370" y="678" class="small">Gerência</text><path d="M1210 750V810" class="line"/><text x="1210" y="840" text-anchor="middle" class="small">VPC / rede local representada</text>
 <text x="1080" y="642" class="small">WAN representada: 200.200.200.3/30*</text>
-<!-- VPN links from cloud to spokes -->
+<!-- Túneis IPsec ponto a ponto: cada filial termina no HUB através da Internet -->
 <path d="M725 620L530 680" class="vpn"/><path d="M865 620L1070 680" class="vpn"/>
-<rect x="540" y="615" width="145" height="34" rx="17" fill="#e9f8fd" stroke="#12a4d8" stroke-width="2"/><text x="612" y="638" text-anchor="middle" class="tagt">VPN IPsec RJ</text>
-<rect x="910" y="615" width="145" height="34" rx="17" fill="#e9f8fd" stroke="#12a4d8" stroke-width="2"/><text x="982" y="638" text-anchor="middle" class="tagt">VPN IPsec PR*</text>
-<!-- footer -->
+<rect x="535" y="615" width="170" height="34" rx="17" fill="#e9f8fd" stroke="#12a4d8" stroke-width="2"/><text x="620" y="638" text-anchor="middle" class="tagt">IPsec HUB ↔ RJ</text>
+<rect x="895" y="615" width="170" height="34" rx="17" fill="#e9f8fd" stroke="#12a4d8" stroke-width="2"/><text x="980" y="638" text-anchor="middle" class="tagt">IPsec HUB ↔ PR*</text>
 <rect x="65" y="900" width="1470" height="42" rx="10" fill="#eaf1f6"/>
-<text x="85" y="927" class="small">* Filial PR e respectivo endereço WAN aguardam validação. Linhas tracejadas azuis: túneis VPN representados; conectividade PR não confirmada.</text>
+<text x="85" y="927" class="small">* Túnel HUB–PR representado como arquitetura prevista; filial PR, endereço WAN e conectividade aguardam validação. Linhas tracejadas azuis: VPN IPsec Site-to-Site.</text>
 </svg>
